@@ -5,4 +5,7 @@
 Napisanie kolokwium na ocene pozytywna
 ## Lista autorów:
 - Adrian Czech
-- Jan Kolwaski
+- Jan Kolwask
+
+## Repo GitHub
+https://github.com/s97581/zadanie_git.git
