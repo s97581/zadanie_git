@@ -9,3 +9,5 @@ Napisanie kolokwium na ocene pozytywna
 
 ## Repo GitHub
 https://github.com/s97581/zadanie_git.git
+
+PLik sekret.txt jest ignorowany przez Git
